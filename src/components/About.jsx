@@ -16,7 +16,7 @@ const About = () => {
     const stats = [
         { num: '6+', label: t.about.yearsLabel },
         { num: '10+', label: language === 'cs' ? 'Projektů' : 'Projects' },
-        { num: '19',  label: language === 'cs' ? 'Let' : 'Years old' },
+        { num: '20',  label: language === 'cs' ? 'Let' : 'Years old' },
     ];
 
     return (

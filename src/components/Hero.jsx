@@ -78,40 +78,6 @@ const Hero = () => {
             </div>
 
             <div className="container">
-                {/* CodeCore badge */}
-                <m.div {...fadeUp(0.3)} style={{ marginBottom: '28px' }}>
-                    <a
-                        href="https://codecore.cz"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        style={{
-                            display: 'inline-flex',
-                            alignItems: 'center',
-                            gap: '8px',
-                            fontFamily: 'JetBrains Mono, monospace',
-                            fontSize: '0.65rem',
-                            letterSpacing: '0.1em',
-                            textTransform: 'uppercase',
-                            color: 'var(--text-muted)',
-                            border: '1px solid var(--border)',
-                            padding: '6px 14px',
-                            textDecoration: 'none',
-                            transition: 'border-color 0.2s, color 0.2s',
-                        }}
-                        onMouseEnter={e => {
-                            e.currentTarget.style.borderColor = 'var(--accent)';
-                            e.currentTarget.style.color = 'var(--accent)';
-                        }}
-                        onMouseLeave={e => {
-                            e.currentTarget.style.borderColor = 'var(--border)';
-                            e.currentTarget.style.color = 'var(--text-muted)';
-                        }}
-                    >
-                        <span style={{ color: 'var(--accent)', fontSize: '0.55rem' }}>▶</span>
-                        {t.hero.workingAt} CodeCore.cz
-                    </a>
-                </m.div>
-
                 {/* Name */}
                 <m.h1
                     {...fadeUp(0.45)}
