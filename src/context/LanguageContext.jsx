@@ -29,13 +29,13 @@ const translations = {
             roles: [
                 { title: "Warranty Technician", desc: "I process warranty claims from fault diagnosis through to communication with the manufacturer. Documentation, photo evidence and repair approvals." },
                 { title: "Mechanic", desc: "Service inspections, diagnostics and repairs of passenger cars. Hands-on workshop work, from routine maintenance to electronics." },
-                { title: "Chinese Car Programmer", desc: "Software updates for control units, coding and programming of Chinese-brand vehicles. This is where IT meets the car." }
+                { title: "Chinese Car Programmer", desc: "Software updates for control units, coding and programming of Voyah, Dongfeng and Hongqi vehicles. This is where IT meets the car." }
             ],
             spec: [
                 ["Company", "Auto Anex Děčín"],
                 ["Location", "Děčín, CZ"],
-                ["Since", "2026"],
-                ["Focus", "Chinese car brands"]
+                ["Since", "Oct 2026"],
+                ["Focus", "Voyah · Dongfeng · Hongqi"]
             ]
         },
         about: {
@@ -107,13 +107,13 @@ const translations = {
             roles: [
                 { title: "Garanční technik", desc: "Zpracovávám garanční reklamace od diagnostiky závady až po komunikaci s výrobcem. Dokumentace, fotodokumentace a schvalování oprav." },
                 { title: "Mechanik", desc: "Servisní prohlídky, diagnostika a opravy osobních vozů. Práce v dílně od běžné údržby až po elektroniku." },
-                { title: "Programátor čínských vozů", desc: "Aktualizace softwaru řídicích jednotek, kódování a programování vozů čínských značek. Tady se IT potkává s autem." }
+                { title: "Programátor čínských vozů", desc: "Aktualizace softwaru řídicích jednotek, kódování a programování vozů Voyah, Dongfeng a Hongqi. Tady se IT potkává s autem." }
             ],
             spec: [
                 ["Firma", "Auto Anex Děčín"],
                 ["Lokace", "Děčín, CZ"],
-                ["Od", "2026"],
-                ["Zaměření", "Čínské značky vozů"]
+                ["Od", "Říjen 2026"],
+                ["Zaměření", "Voyah · Dongfeng · Hongqi"]
             ]
         },
         about: {
