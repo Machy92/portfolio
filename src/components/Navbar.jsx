@@ -3,7 +3,7 @@ import { m, AnimatePresence } from 'framer-motion';
 import { Menu, X } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 
-const SECTIONS = ['hero', 'about', 'services', 'skills', 'projects', 'contact'];
+const SECTIONS = ['hero', 'work', 'about', 'projects', 'contact'];
 
 const Navbar = () => {
     const { t, toggleLanguage, language } = useLanguage();
@@ -21,6 +21,7 @@ const Navbar = () => {
             }
             setActive(current);
         };
+        onScroll();
         window.addEventListener('scroll', onScroll, { passive: true });
         return () => window.removeEventListener('scroll', onScroll);
     }, []);
@@ -31,18 +32,23 @@ const Navbar = () => {
         return () => window.removeEventListener('resize', onResize);
     }, []);
 
-    const links = [
-        { href: '#about', label: t.nav.about, id: 'about' },
-        { href: '#services', label: t.nav.services, id: 'services' },
-        { href: '#projects', label: t.nav.projects, id: 'projects' },
-        { href: '#contact', label: t.nav.contact, id: 'contact' },
-    ];
+    const links = SECTIONS.slice(1).map((id, i) => ({
+        id,
+        href: `#${id}`,
+        num: String(i + 1).padStart(2, '0'),
+        label: t.nav[id],
+    }));
+
+    const onDark = active === 'work' && !menuOpen;
 
     return (
         <>
-            <nav className={`navbar${scrolled ? ' scrolled' : ''}`}>
+            <nav className={`navbar${scrolled ? ' scrolled' : ''}${onDark ? ' on-dark' : ''}`}>
                 <div className="navbar-inner">
-                    <a href="#hero" className="nav-logo">M<span>.</span>M</a>
+                    <a href="#hero" className="nav-logo">
+                        <span className="nav-logo-mark">MM</span>
+                        <span className="nav-logo-text">Machovský</span>
+                    </a>
 
                     <div className="desktop-nav">
                         {links.map(link => (
@@ -51,11 +57,13 @@ const Navbar = () => {
                                 href={link.href}
                                 className={`nav-link${active === link.id ? ' active' : ''}`}
                             >
+                                <span className="nav-num">{link.num}</span>
                                 {link.label}
                             </a>
                         ))}
-                        <button className="nav-lang-btn" onClick={toggleLanguage}>
-                            {language === 'cs' ? 'EN' : 'CS'}
+                        <button className="nav-lang-btn" onClick={toggleLanguage} aria-label="Switch language">
+                            <span className={language === 'cs' ? 'on' : ''}>CS</span>
+                            <span className={language === 'en' ? 'on' : ''}>EN</span>
                         </button>
                     </div>
 
@@ -81,18 +89,19 @@ const Navbar = () => {
                                 className="mobile-menu-link"
                                 initial={{ opacity: 0, y: 18 }}
                                 animate={{ opacity: 1, y: 0 }}
-                                transition={{ delay: i * 0.07 }}
+                                transition={{ delay: i * 0.06 }}
                                 onClick={() => setMenuOpen(false)}
                             >
+                                <span className="nav-num">{link.num}</span>
                                 {link.label}
                             </m.a>
                         ))}
                         <button
                             className="nav-lang-btn"
-                            style={{ marginTop: '8px' }}
                             onClick={() => { toggleLanguage(); setMenuOpen(false); }}
                         >
-                            {language === 'cs' ? 'EN' : 'CS'}
+                            <span className={language === 'cs' ? 'on' : ''}>CS</span>
+                            <span className={language === 'en' ? 'on' : ''}>EN</span>
                         </button>
                     </m.div>
                 )}

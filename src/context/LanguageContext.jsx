@@ -5,130 +5,158 @@ const LanguageContext = createContext();
 const translations = {
     en: {
         nav: {
+            work: "Now",
             about: "About",
-            services: "Services",
-            projects: "Projects",
+            projects: "Web",
             contact: "Contact"
         },
         hero: {
+            meta: "Portfolio — 2026",
+            status: "Currently at Auto Anex Děčín",
             title: ["MATĚJ", "MACHOVSKÝ"],
-            subtitle: "IT Graduate & Front-End Creative",
-            cta: "See My Work",
-            learnMore: "About Me"
+            intro: "Technician between the workshop and the keyboard. By day I handle warranty repairs, service and software of Chinese cars. After hours I build websites.",
+            cta: "What I do now",
+            secondary: "Web projects",
+            roles: ["Warranty Technician", "Mechanic", "Vehicle Programmer", "Web Developer"],
+            photoCaption: "Auto Anex Děčín",
+            marquee: ["Warranty", "Diagnostics", "Service", "ECU Programming", "Software Updates", "React", "Next.js", "Supabase", "Custom Websites"]
         },
-        about: {
-            label: "01 — About",
-            title: "About Me",
-            bio: "I'm a 20-year-old developer and IT graduate from Ústí nad Labem. I build websites and web applications — beautiful, fast, and functional.",
-            yearsLabel: "Years Coding",
-            journeyTitle: "My Journey",
-            cards: [
-                { title: "Who am I?", desc: "Creative developer passionate about building digital experiences that matter." },
-                { title: "Location", desc: "Based in Ústí nad Labem, Czech Republic. Open to remote work." },
-                { title: "Education", desc: "IT graduate from SPŠUL, focusing on software development." },
-                { title: "Tech Stack", desc: "Specializing in React ecosystem, Three.js, and modern CSS." }
+        work: {
+            label: "Now",
+            company: "Auto Anex Děčín",
+            title: "From code on the web to software in cars.",
+            lead: "At Auto Anex Děčín I work in three roles at once. Warranty, workshop and electronics: my IT background finally meets something with wheels.",
+            roles: [
+                { title: "Warranty Technician", desc: "I process warranty claims from fault diagnosis through to communication with the manufacturer. Documentation, photo evidence and repair approvals." },
+                { title: "Mechanic", desc: "Service inspections, diagnostics and repairs of passenger cars. Hands-on workshop work, from routine maintenance to electronics." },
+                { title: "Chinese Car Programmer", desc: "Software updates for control units, coding and programming of Chinese-brand vehicles. This is where IT meets the car." }
             ],
-            timeline: [
-                { year: "2020", title: "Started Coding", desc: "Wrote my first line of HTML/CSS. Fell in love with creating things for the web." },
-                { year: "2022", title: "Freelancing", desc: "Completed my first paid commercial projects for local clients." },
-                { year: "2023", title: "Advanced Web Apps", desc: "Deep dived into React, Next.js, and full-stack development with Supabase." },
-                { year: "2026", title: "The Next Step", desc: "Building the future directly from Ústí nad Labem. Ready for big challenges." }
+            spec: [
+                ["Company", "Auto Anex Děčín"],
+                ["Location", "Děčín, CZ"],
+                ["Since", "2026"],
+                ["Focus", "Chinese car brands"]
             ]
         },
-        skills: {
-            title: "Technologies I Use"
-        },
-        services: {
-            label: "03 — Services",
-            title: "What I Do",
+        about: {
+            label: "About",
+            title: "Cars & code.",
+            bio: "I'm a 20-year-old IT graduate from Ústí nad Labem. I've been writing code since 2020 and today I also work with cars every day. Both have one thing in common: they have to work, and when they don't, you have to find out why.",
+            stats: [
+                { num: "20", label: "Years old" },
+                { num: "6+", label: "Years coding" },
+                { num: "10+", label: "Web projects" }
+            ],
             cards: [
-                { title: "Web Development", desc: "Custom websites built with modern technologies like React and Next.js. Fast, SEO-friendly, and responsive." },
-                { title: "UI/UX Design", desc: "Designing intuitive and visually stunning interfaces. Focusing on user experience and brand identity." },
-                { title: "Optimization", desc: "Improving website performance and speed. Ensuring your site loads fast and ranks high on search engines." },
-                { title: "Web Applications", desc: "Full-featured web apps with user authentication, real-time data, and database integration. Built with React, Next.js, and Supabase." }
+                { title: "Who am I", desc: "A technician working where the workshop meets IT." },
+                { title: "Location", desc: "Ústí nad Labem, working in Děčín." },
+                { title: "Education", desc: "IT graduate from SPŠUL, software development." },
+                { title: "Web stack", desc: "React, Next.js, Supabase, Three.js." }
+            ],
+            journeyTitle: "Journey",
+            timeline: [
+                { year: "2020", title: "First code", desc: "Wrote my first HTML/CSS and fell in love with building things." },
+                { year: "2022", title: "Freelancing", desc: "First paid commercial projects for local clients." },
+                { year: "2023", title: "Web apps", desc: "React, Next.js and full-stack development with Supabase." },
+                { year: "2026", title: "Auto Anex Děčín", desc: "Warranty technician, mechanic and programmer of Chinese cars." }
             ]
         },
         projects: {
-            label: "04 — Projects",
-            title: "Featured Work",
-            viewLive: "View Live Project",
-            inDev: "In Development",
+            label: "Web",
+            title: "I still build websites.",
+            lead: "Alongside cars I take on custom websites and web apps: fast, responsive and built to fit the brand.",
+            services: ["Websites", "Web apps", "UI/UX design", "Optimization"],
+            stackTitle: "Tech stack",
             items: [
-                { title: "Hostinec pod kaštany", desc: "A professionally crafted website for a traditional Czech inn. Focused on increasing reservation conversions and showcasing the menu with a modern, appetizing design." },
-                { title: "K-Head Spa Therapy", desc: "A serene, spa-focused web application. Features smooth animations and a calming color palette to reflect the brand's identity. Integrated booking information." },
-                { title: "Markéta Beauty", desc: "A modern website for a beauty salon in Ústí nad Labem. Clean layout, service overview, and a calming aesthetic tailored to the brand." },
-                { title: "Barel Cup 2026", desc: "A web application for a street hockey tournament. Features team registration, a standings table, and live event information." }
+                { title: "Hostinec pod kaštany", desc: "Website for a traditional Czech inn." },
+                { title: "K-Head Spa Therapy", desc: "Calm, spa-focused web presentation." },
+                { title: "Markéta Beauty", desc: "Beauty salon in Ústí nad Labem." },
+                { title: "Barel Cup 2026", desc: "Street hockey tournament web app." }
             ]
         },
         contact: {
-            label: "05 — Contact",
-            title: "Let's Work Together",
-            desc: "Have a project in mind or just want to say hi? My inbox is always open.",
-            footer: "Built with React & Three.js."
+            label: "Contact",
+            title: "Let's talk.",
+            desc: "A car question, a website or just want to say hi? Write to me.",
+            footer: "Built with React & Framer Motion."
         }
     },
     cs: {
         nav: {
-            about: "O Mně",
-            services: "Služby",
-            projects: "Projekty",
+            work: "Teď",
+            about: "O mně",
+            projects: "Weby",
             contact: "Kontakt"
         },
         hero: {
+            meta: "Portfolio — 2026",
+            status: "Aktuálně v Auto Anex Děčín",
             title: ["MATĚJ", "MACHOVSKÝ"],
-            subtitle: "Absolvent IT & Front-End Vývojář",
-            cta: "Moje Práce",
-            learnMore: "O Mně"
+            intro: "Technik mezi dílnou a klávesnicí. Přes den řeším garance, servis a software čínských vozů, po práci stavím weby.",
+            cta: "Co dělám teď",
+            secondary: "Webové projekty",
+            roles: ["Garanční technik", "Mechanik", "Programátor vozů", "Web developer"],
+            photoCaption: "Auto Anex Děčín",
+            marquee: ["Garance", "Diagnostika", "Servis", "Programování ŘJ", "Aktualizace SW", "React", "Next.js", "Supabase", "Weby na míru"]
         },
-        about: {
-            label: "01 — O Mně",
-            title: "O Mně",
-            bio: "Jsem 20letý vývojář a absolvent IT z Ústí nad Labem. Tvořím weby i webové aplikace — krásné, rychlé a funkční.",
-            yearsLabel: "Let Kóduji",
-            journeyTitle: "Můj Příběh",
-            cards: [
-                { title: "Kdo jsem?", desc: "Kreativní vývojář s vášní pro tvorbu digitálních zážitků, které dávají smysl." },
-                { title: "Lokace", desc: "Jsem z Ústí nad Labem. Otevřený práci na dálku." },
-                { title: "Vzdělání", desc: "Absolvent IT na SPŠUL, zaměření na vývoj softwaru a webových aplikací." },
-                { title: "Stack", desc: "Specializace na React ekosystém, Three.js a moderní CSS." }
+        work: {
+            label: "Teď",
+            company: "Auto Anex Děčín",
+            title: "Od kódu na webu po software v autech.",
+            lead: "V Auto Anex Děčín působím ve třech rolích najednou. Garance, dílna i elektronika: moje IT zázemí se konečně potkalo s něčím, co má kola.",
+            roles: [
+                { title: "Garanční technik", desc: "Zpracovávám garanční reklamace od diagnostiky závady až po komunikaci s výrobcem. Dokumentace, fotodokumentace a schvalování oprav." },
+                { title: "Mechanik", desc: "Servisní prohlídky, diagnostika a opravy osobních vozů. Práce v dílně od běžné údržby až po elektroniku." },
+                { title: "Programátor čínských vozů", desc: "Aktualizace softwaru řídicích jednotek, kódování a programování vozů čínských značek. Tady se IT potkává s autem." }
             ],
-            timeline: [
-                { year: "2020", title: "Začátky Kódování", desc: "Napsal jsem svůj první řádek HTML/CSS. Zamiloval jsem se do tvorby webů." },
-                { year: "2022", title: "Freelancing", desc: "Dokončil jsem své první placené komerční projekty pro lokální klienty." },
-                { year: "2023", title: "Pokročilé Web Apps", desc: "Ponořil jsem se do Reactu, Next.js a full-stack vývoje se Supabase." },
-                { year: "2026", title: "Další Krok", desc: "Tvořím budoucnost přímo z Ústí nad Labem. Připraven na velké výzvy." }
+            spec: [
+                ["Firma", "Auto Anex Děčín"],
+                ["Lokace", "Děčín, CZ"],
+                ["Od", "2026"],
+                ["Zaměření", "Čínské značky vozů"]
             ]
         },
-        skills: {
-            title: "Technologie"
-        },
-        services: {
-            label: "03 — Služby",
-            title: "Co Dělám",
+        about: {
+            label: "O mně",
+            title: "Auta & kód.",
+            bio: "Jsem 20letý absolvent IT z Ústí nad Labem. Kóduju od roku 2020 a dnes navíc každý den pracuju s auty. Obojí má jedno společné: musí to fungovat, a když to nefunguje, je potřeba zjistit proč.",
+            stats: [
+                { num: "20", label: "Let" },
+                { num: "6+", label: "Let kóduju" },
+                { num: "10+", label: "Webových projektů" }
+            ],
             cards: [
-                { title: "Web Vývoj", desc: "Weby na míru postavené na moderních technologiích jako React a Next.js. Rychlé, SEO-friendly a responsivní." },
-                { title: "UI/UX Design", desc: "Navrhování intuitivních a vizuálně úchvatných rozhraní. Důraz na uživatelskou přívětivost a identitu značky." },
-                { title: "Optimalizace", desc: "Zlepšování výkonu a rychlosti webu. Zajištění rychlého načítání a vysokých pozic ve vyhledávačích." },
-                { title: "Webové Aplikace", desc: "Plnohodnotné webové aplikace s přihlašováním, real-time daty a databázovou integrací. Postavené na Reactu, Next.js a Supabase." }
+                { title: "Kdo jsem", desc: "Technik na pomezí dílny a IT." },
+                { title: "Lokace", desc: "Ústí nad Labem, práce v Děčíně." },
+                { title: "Vzdělání", desc: "Absolvent IT na SPŠUL, vývoj softwaru." },
+                { title: "Web stack", desc: "React, Next.js, Supabase, Three.js." }
+            ],
+            journeyTitle: "Můj příběh",
+            timeline: [
+                { year: "2020", title: "První kód", desc: "Napsal jsem první řádky HTML/CSS a zamiloval se do tvoření." },
+                { year: "2022", title: "Freelancing", desc: "První placené zakázky pro lokální klienty." },
+                { year: "2023", title: "Webové aplikace", desc: "React, Next.js a full-stack vývoj se Supabase." },
+                { year: "2026", title: "Auto Anex Děčín", desc: "Garanční technik, mechanik a programátor čínských vozů." }
             ]
         },
         projects: {
-            label: "04 — Projekty",
-            title: "Vybrané Projekty",
-            viewLive: "Zobrazit Projekt",
-            inDev: "Ve Vývoji",
+            label: "Weby",
+            title: "Weby dělám dál.",
+            lead: "Vedle aut beru i zakázky na weby a webové aplikace: rychlé, responzivní a sedící ke značce.",
+            services: ["Weby na míru", "Webové aplikace", "UI/UX design", "Optimalizace"],
+            stackTitle: "Technologie",
             items: [
-                { title: "Hostinec pod kaštany", desc: "Profesionálně zpracovaný web pro tradiční českou hospodu. Zaměřeno na zvýšení rezervací a prezentaci menu v moderním, chutném designu." },
-                { title: "K-Head Spa Therapy", desc: "Klidná webová aplikace pro lázeňské služby. Využívá jemné animace a uklidňující barvy. Integrované rezervační informace." },
-                { title: "Markéta Beauty", desc: "Moderní web pro kosmetický salon v Ústí nad Labem. Čistý layout, přehled služeb a uklidňující estetika přizpůsobená značce." },
-                { title: "Barel Cup 2026", desc: "Webová aplikace pro streetový hokejbalový turnaj. Registrace týmů, tabulka výsledků a aktuální informace o turnaji." }
+                { title: "Hostinec pod kaštany", desc: "Web pro tradiční českou hospodu." },
+                { title: "K-Head Spa Therapy", desc: "Klidná prezentace lázeňských služeb." },
+                { title: "Markéta Beauty", desc: "Kosmetický salon v Ústí nad Labem." },
+                { title: "Barel Cup 2026", desc: "Aplikace pro hokejbalový turnaj." }
             ]
         },
         contact: {
-            label: "05 — Kontakt",
-            title: "Pojďme Spolupracovat",
-            desc: "Máš nápad na projekt nebo chceš jen pozdravit? Moje schránka je vždy otevřená.",
-            footer: "Postaveno na React & Three.js."
+            label: "Kontakt",
+            title: "Ozvi se.",
+            desc: "Dotaz k autu, nový web, nebo jen pozdrav? Napiš mi.",
+            footer: "Postaveno na React & Framer Motion."
         }
     }
 };

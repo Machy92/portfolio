@@ -1,10 +1,8 @@
 import React, { useState } from 'react';
-import Background from './components/Background';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
+import Work from './components/Work';
 import About from './components/About';
-import Skills from './components/Skills';
-import Services from './components/Services';
 import Projects from './components/Projects';
 import Contact from './components/Contact';
 import SmoothScroll from './components/SmoothScroll';
@@ -25,16 +23,14 @@ function App() {
         {!isLoading && (
           <>
             <Navbar />
-            <Background />
             <SmoothScroll>
-              <div className="App">
+              <main className="App">
                 <Hero />
+                <Work />
                 <About />
-                <Services />
-                <Skills />
                 <Projects />
                 <Contact />
-              </div>
+              </main>
             </SmoothScroll>
           </>
         )}

@@ -1,157 +1,88 @@
 import React from 'react';
 import { m } from 'framer-motion';
-import { ArrowRight, ArrowDown } from 'lucide-react';
+import { ArrowRight, ArrowDownRight } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
+import profileImg from '../assets/profile.jpg';
 
+const ease = [0.22, 1, 0.36, 1];
 const fadeUp = (delay = 0) => ({
     initial: { opacity: 0, y: 28 },
     animate: { opacity: 1, y: 0 },
-    transition: { duration: 0.75, ease: [0.22, 1, 0.36, 1], delay },
+    transition: { duration: 0.8, ease, delay },
 });
 
 const Hero = () => {
-    const { t, language } = useLanguage();
+    const { t } = useLanguage();
+    const marquee = [...t.hero.marquee, ...t.hero.marquee];
 
     return (
-        <section
-            id="hero"
-            style={{
-                minHeight: '100dvh',
-                display: 'flex',
-                flexDirection: 'column',
-                justifyContent: 'flex-end',
-                paddingTop: 'var(--nav-height)',
-                paddingBottom: '72px',
-                position: 'relative',
-                overflow: 'hidden',
-            }}
-        >
-            {/* Available dot — top right */}
-            <m.div
-                {...fadeUp(0.6)}
-                style={{
-                    position: 'absolute',
-                    top: 'calc(var(--nav-height) + 28px)',
-                    right: '40px',
-                    display: 'flex',
-                    alignItems: 'center',
-                    gap: '8px',
-                }}
-            >
-                <span style={{
-                    width: 8,
-                    height: 8,
-                    borderRadius: '50%',
-                    background: '#22C55E',
-                    display: 'inline-block',
-                    animation: 'pulse-dot 2s infinite',
-                    flexShrink: 0,
-                }} />
-                <span style={{
-                    fontFamily: 'JetBrains Mono, monospace',
-                    fontSize: '0.65rem',
-                    color: 'var(--text-muted)',
-                    letterSpacing: '0.1em',
-                    textTransform: 'uppercase',
-                }}>
-                    {language === 'cs' ? 'Dostupný pro projekty' : 'Available for projects'}
-                </span>
-            </m.div>
-
-            {/* Background year — decorative */}
-            <div
-                aria-hidden="true"
-                style={{
-                    position: 'absolute',
-                    right: '-16px',
-                    bottom: '48px',
-                    fontFamily: 'Bebas Neue, sans-serif',
-                    fontSize: 'clamp(160px, 28vw, 380px)',
-                    color: 'rgba(255,255,255,0.022)',
-                    letterSpacing: '-0.04em',
-                    lineHeight: 1,
-                    userSelect: 'none',
-                    pointerEvents: 'none',
-                }}
-            >
-                '26
-            </div>
-
+        <section id="hero" className="hero">
             <div className="container">
-                {/* Name */}
-                <m.h1
-                    {...fadeUp(0.45)}
-                    style={{
-                        fontSize: 'clamp(4rem, 14vw, 14rem)',
-                        letterSpacing: '-0.01em',
-                        lineHeight: 0.88,
-                        marginBottom: '36px',
-                    }}
-                >
-                    {t.hero.title[0]}
-                    <br />
-                    {t.hero.title[1]}
-                </m.h1>
-
-                {/* Bottom row */}
-                <m.div
-                    {...fadeUp(0.6)}
-                    style={{
-                        display: 'flex',
-                        alignItems: 'center',
-                        justifyContent: 'space-between',
-                        flexWrap: 'wrap',
-                        gap: '24px',
-                        borderTop: '1px solid var(--border)',
-                        paddingTop: '28px',
-                    }}
-                >
-                    <div>
-                        <p style={{
-                            fontFamily: 'JetBrains Mono, monospace',
-                            fontSize: '0.72rem',
-                            color: 'var(--text-muted)',
-                            letterSpacing: '0.1em',
-                            textTransform: 'uppercase',
-                            marginBottom: '4px',
-                        }}>
-                            {t.hero.subtitle}
-                        </p>
-                        <p style={{
-                            fontFamily: 'JetBrains Mono, monospace',
-                            fontSize: '0.62rem',
-                            color: 'var(--text-subtle)',
-                            letterSpacing: '0.06em',
-                        }}>
-                            Ústí nad Labem, CZ
-                        </p>
-                    </div>
-
-                    <div style={{ display: 'flex', gap: '12px', flexWrap: 'wrap' }}>
-                        <a href="#projects" className="btn-primary">
-                            {t.hero.cta} <ArrowRight size={15} />
-                        </a>
-                        <a href="#about" className="btn-outline">
-                            {t.hero.learnMore}
-                        </a>
-                    </div>
+                <m.div {...fadeUp(0.1)} className="hero-meta">
+                    <span>{t.hero.meta}</span>
+                    <span>Ústí n. L. / Děčín</span>
+                    <span className="hero-status">
+                        <span className="status-dot" />
+                        {t.hero.status}
+                    </span>
                 </m.div>
+
+                <h1 className="hero-name">
+                    {t.hero.title.map((line, i) => (
+                        <span key={line} className="hero-name-line">
+                            <m.span
+                                initial={{ y: '105%' }}
+                                animate={{ y: 0 }}
+                                transition={{ duration: 0.9, ease, delay: 0.15 + i * 0.1 }}
+                            >
+                                {line}
+                            </m.span>
+                        </span>
+                    ))}
+                </h1>
+
+                <div className="hero-grid">
+                    <m.div {...fadeUp(0.45)} className="hero-intro">
+                        <p>{t.hero.intro}</p>
+                        <div className="hero-ctas">
+                            <a href="#work" className="btn-primary">
+                                {t.hero.cta} <ArrowRight size={16} />
+                            </a>
+                            <a href="#projects" className="btn-outline">
+                                {t.hero.secondary}
+                            </a>
+                        </div>
+                    </m.div>
+
+                    <m.ol {...fadeUp(0.55)} className="hero-roles">
+                        {t.hero.roles.map((role, i) => (
+                            <li key={role}>
+                                <span className="mono-num">{String(i + 1).padStart(2, '0')}</span>
+                                <span>{role}</span>
+                                {i < 3 && <ArrowDownRight size={14} className="role-arrow" />}
+                            </li>
+                        ))}
+                    </m.ol>
+
+                    <m.figure {...fadeUp(0.65)} className="hero-photo">
+                        <img src={profileImg} alt="Matěj Machovský" decoding="async" />
+                        <figcaption>
+                            <span>{t.hero.photoCaption}</span>
+                            <span>2026</span>
+                        </figcaption>
+                    </m.figure>
+                </div>
             </div>
 
-            {/* Scroll indicator */}
-            <m.div
-                animate={{ y: [0, 7, 0] }}
-                transition={{ repeat: Infinity, duration: 2.2, ease: 'easeInOut' }}
-                style={{
-                    position: 'absolute',
-                    bottom: '28px',
-                    left: '50%',
-                    transform: 'translateX(-50%)',
-                    color: 'var(--text-subtle)',
-                }}
-            >
-                <ArrowDown size={17} />
-            </m.div>
+            <div className="marquee" aria-hidden="true">
+                <div className="marquee-track">
+                    {marquee.map((item, i) => (
+                        <span key={i} className="marquee-item">
+                            {item}<span className="marquee-sep">✦</span>
+                        </span>
+                    ))}
+                </div>
+            </div>
         </section>
     );
 };
