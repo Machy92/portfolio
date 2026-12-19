@@ -5,27 +5,27 @@ const LanguageContext = createContext();
 const translations = {
     en: {
         nav: {
-            work: "Now",
+            work: "Experience",
             about: "About",
             projects: "Web",
             contact: "Contact"
         },
         hero: {
             meta: "Portfolio — 2026",
-            status: "Currently at Auto Anex Děčín",
+            status: "Open for web projects",
             title: ["MATĚJ", "MACHOVSKÝ"],
-            intro: "Technician between the workshop and the keyboard. By day I handle warranty repairs, service and software of Chinese cars. After hours I build websites.",
-            cta: "What I do now",
-            secondary: "Web projects",
-            roles: ["Warranty Technician", "Mechanic", "Vehicle Programmer", "Web Developer"],
-            photoCaption: "Auto Anex Děčín",
-            marquee: ["Warranty", "Diagnostics", "Service", "ECU Programming", "Software Updates", "React", "Next.js", "Supabase", "Custom Websites"]
+            intro: "Web developer and technician from Ústí nad Labem. I design and build custom websites and web apps, and I also understand cars and the software inside them.",
+            cta: "Web projects",
+            secondary: "Get in touch",
+            roles: ["Web Developer", "UI/UX Design", "Diagnostics & Service", "Vehicle Software"],
+            photoCaption: "Ústí nad Labem",
+            marquee: ["Custom Websites", "Web Apps", "React", "Next.js", "Supabase", "UI/UX", "Diagnostics", "ECU Programming"]
         },
         work: {
-            label: "Now",
+            label: "Experience",
             company: "Auto Anex Děčín",
-            title: "From code on the web to software in cars.",
-            lead: "At Auto Anex Děčín I work in three roles at once. Warranty, workshop and electronics: my IT background finally meets something with wheels.",
+            title: "Software in cars, too.",
+            lead: "Besides the web I work at Auto Anex Děčín, where I handle warranty claims, servicing and vehicle software.",
             roles: [
                 { title: "Warranty Technician", desc: "I process warranty claims from fault diagnosis through to communication with the manufacturer. Documentation, photo evidence and repair approvals." },
                 { title: "Mechanic", desc: "Service inspections, diagnostics and repairs of passenger cars. Hands-on workshop work, from routine maintenance to electronics." },
@@ -40,7 +40,7 @@ const translations = {
         },
         about: {
             label: "About",
-            title: "Cars & code.",
+            title: "Code & cars.",
             bio: "I'm a 20-year-old IT graduate from Ústí nad Labem. I've been writing code since 2020 and today I also work with cars every day. Both have one thing in common: they have to work, and when they don't, you have to find out why.",
             stats: [
                 { num: "20", label: "Years old" },
@@ -48,7 +48,7 @@ const translations = {
                 { num: "10+", label: "Web projects" }
             ],
             cards: [
-                { title: "Who am I", desc: "A technician working where the workshop meets IT." },
+                { title: "Who am I", desc: "A web developer with a hands-on technical background." },
                 { title: "Location", desc: "Ústí nad Labem, working in Děčín." },
                 { title: "Education", desc: "IT graduate from SPŠUL, software development." },
                 { title: "Web stack", desc: "React, Next.js, Supabase, Three.js." }
@@ -63,8 +63,8 @@ const translations = {
         },
         projects: {
             label: "Web",
-            title: "I still build websites.",
-            lead: "Alongside cars I take on custom websites and web apps: fast, responsive and built to fit the brand.",
+            title: "Websites built to fit.",
+            lead: "I design and build custom websites and web apps: fast, responsive and built to fit the brand.",
             services: ["Websites", "Web apps", "UI/UX design", "Optimization"],
             stackTitle: "Tech stack",
             items: [
@@ -77,33 +77,33 @@ const translations = {
         contact: {
             label: "Contact",
             title: "Let's talk.",
-            desc: "A car question, a website or just want to say hi? Write to me.",
+            desc: "A new website, a collaboration or just want to say hi? Write to me.",
             footer: "Built with React & Framer Motion."
         }
     },
     cs: {
         nav: {
-            work: "Teď",
+            work: "Praxe",
             about: "O mně",
             projects: "Weby",
             contact: "Kontakt"
         },
         hero: {
             meta: "Portfolio — 2026",
-            status: "Aktuálně v Auto Anex Děčín",
+            status: "Beru zakázky na weby",
             title: ["MATĚJ", "MACHOVSKÝ"],
-            intro: "Technik mezi dílnou a klávesnicí. Přes den řeším garance, servis a software čínských vozů, po práci stavím weby.",
-            cta: "Co dělám teď",
-            secondary: "Webové projekty",
-            roles: ["Garanční technik", "Mechanik", "Programátor vozů", "Web developer"],
-            photoCaption: "Auto Anex Děčín",
-            marquee: ["Garance", "Diagnostika", "Servis", "Programování ŘJ", "Aktualizace SW", "React", "Next.js", "Supabase", "Weby na míru"]
+            intro: "Web developer a technik z Ústí nad Labem. Navrhuju a stavím weby a webové aplikace na míru a rozumím i autům a softwaru v nich.",
+            cta: "Webové projekty",
+            secondary: "Napiš mi",
+            roles: ["Web developer", "UI/UX design", "Diagnostika & servis", "Software vozů"],
+            photoCaption: "Ústí nad Labem",
+            marquee: ["Weby na míru", "Webové aplikace", "React", "Next.js", "Supabase", "UI/UX", "Diagnostika", "Programování ŘJ"]
         },
         work: {
-            label: "Teď",
+            label: "Praxe",
             company: "Auto Anex Děčín",
-            title: "Od kódu na webu po software v autech.",
-            lead: "V Auto Anex Děčín působím ve třech rolích najednou. Garance, dílna i elektronika: moje IT zázemí se konečně potkalo s něčím, co má kola.",
+            title: "Software i v autech.",
+            lead: "Kromě webů pracuju v Auto Anex Děčín, kde mám na starosti garance, servis a software vozů.",
             roles: [
                 { title: "Garanční technik", desc: "Zpracovávám garanční reklamace od diagnostiky závady až po komunikaci s výrobcem. Dokumentace, fotodokumentace a schvalování oprav." },
                 { title: "Mechanik", desc: "Servisní prohlídky, diagnostika a opravy osobních vozů. Práce v dílně od běžné údržby až po elektroniku." },
@@ -118,7 +118,7 @@ const translations = {
         },
         about: {
             label: "O mně",
-            title: "Auta & kód.",
+            title: "Kód & auta.",
             bio: "Jsem 20letý absolvent IT z Ústí nad Labem. Kóduju od roku 2020 a dnes navíc každý den pracuju s auty. Obojí má jedno společné: musí to fungovat, a když to nefunguje, je potřeba zjistit proč.",
             stats: [
                 { num: "20", label: "Let" },
@@ -126,7 +126,7 @@ const translations = {
                 { num: "10+", label: "Webových projektů" }
             ],
             cards: [
-                { title: "Kdo jsem", desc: "Technik na pomezí dílny a IT." },
+                { title: "Kdo jsem", desc: "Web developer s technickým zázemím." },
                 { title: "Lokace", desc: "Ústí nad Labem, práce v Děčíně." },
                 { title: "Vzdělání", desc: "Absolvent IT na SPŠUL, vývoj softwaru." },
                 { title: "Web stack", desc: "React, Next.js, Supabase, Three.js." }
@@ -141,8 +141,8 @@ const translations = {
         },
         projects: {
             label: "Weby",
-            title: "Weby dělám dál.",
-            lead: "Vedle aut beru i zakázky na weby a webové aplikace: rychlé, responzivní a sedící ke značce.",
+            title: "Weby na míru.",
+            lead: "Navrhuju a stavím weby a webové aplikace: rychlé, responzivní a sedící ke značce.",
             services: ["Weby na míru", "Webové aplikace", "UI/UX design", "Optimalizace"],
             stackTitle: "Technologie",
             items: [
@@ -155,7 +155,7 @@ const translations = {
         contact: {
             label: "Kontakt",
             title: "Ozvi se.",
-            desc: "Dotaz k autu, nový web, nebo jen pozdrav? Napiš mi.",
+            desc: "Nový web, spolupráce, nebo jen pozdrav? Napiš mi.",
             footer: "Postaveno na React & Framer Motion."
         }
     }

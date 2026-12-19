@@ -16,7 +16,7 @@ const About = () => {
     return (
         <section id="about" className="section">
             <div className="container">
-                <SectionHeader index="02" label={t.about.label} />
+                <SectionHeader index="01" label={t.about.label} />
 
                 <div className="about-grid">
                     <div>

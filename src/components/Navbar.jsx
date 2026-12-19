@@ -3,7 +3,7 @@ import { m, AnimatePresence } from 'framer-motion';
 import { Menu, X } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 
-const SECTIONS = ['hero', 'work', 'about', 'projects', 'contact'];
+const SECTIONS = ['hero', 'about', 'projects', 'work', 'contact'];
 
 const Navbar = () => {
     const { t, toggleLanguage, language } = useLanguage();

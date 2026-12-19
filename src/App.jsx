@@ -26,9 +26,9 @@ function App() {
             <SmoothScroll>
               <main className="App">
                 <Hero />
-                <Work />
                 <About />
                 <Projects />
+                <Work />
                 <Contact />
               </main>
             </SmoothScroll>

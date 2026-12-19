@@ -45,10 +45,10 @@ const Hero = () => {
                     <m.div {...fadeUp(0.45)} className="hero-intro">
                         <p>{t.hero.intro}</p>
                         <div className="hero-ctas">
-                            <a href="#work" className="btn-primary">
+                            <a href="#projects" className="btn-primary">
                                 {t.hero.cta} <ArrowRight size={16} />
                             </a>
-                            <a href="#projects" className="btn-outline">
+                            <a href="#contact" className="btn-outline">
                                 {t.hero.secondary}
                             </a>
                         </div>

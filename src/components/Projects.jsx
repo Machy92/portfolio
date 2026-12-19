@@ -29,7 +29,7 @@ const Projects = () => {
     return (
         <section id="projects" className="section">
             <div className="container">
-                <SectionHeader index="03" label={t.projects.label} />
+                <SectionHeader index="02" label={t.projects.label} />
 
                 <div className="projects-head">
                     <m.h2 {...reveal(0)} className="display-lg">{t.projects.title}</m.h2>

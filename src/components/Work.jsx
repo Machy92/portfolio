@@ -19,7 +19,7 @@ const Work = () => {
     return (
         <section id="work" className="section section-dark">
             <div className="container">
-                <SectionHeader index="01" label={`${t.work.label} — ${t.work.company}`} />
+                <SectionHeader index="03" label={`${t.work.label} — ${t.work.company}`} />
 
                 <div className="work-head">
                     <m.h2 {...reveal(0)} className="display-lg">{t.work.title}</m.h2>
